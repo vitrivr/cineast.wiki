@@ -11,6 +11,7 @@
   * [[Implementing New Features]]
 * Advanced
   * [[Extraction to File and Import]]
+  * [[Working with IIIF]]
 * API Documentation
   * [[Websocket API]]
     * [[WS API Temporal Query]]
