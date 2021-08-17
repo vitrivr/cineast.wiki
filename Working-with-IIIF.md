@@ -144,7 +144,7 @@ Optional parameter to specify the format of the Image API resources to be downlo
 | `webp` | image/webp |
 
 ## Presentation API
-Cineast can donwload all image resources in all the canvases of a manifest file. All donwloaded images will be saved to a folder named after the manifest inside the `path` specified in the config file.
+Cineast can download all image resources in all the canvases of a manifest file. All downloaded images will be saved to a folder named after the manifest inside the `path` specified in the config file.
 
 Presentation API versions supported by Cineast:
 - 2.1.1
