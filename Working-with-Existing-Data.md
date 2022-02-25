@@ -7,9 +7,9 @@ For Cottontail, we provide folders which contain extracted features and metadata
 Simply unzip the provided zip and make sure your cottontail config points to the correct folder.
 
 ## Cineast Setup
-We should provide Cineast config files in the same download-path as the datasets. It is possible that config formats have changed. If that happens, please make the corresponding changes and alert your supervisor so they can fix the file.
+We should provide Cineast config files in the appropriate competition repos. It is possible that config formats have changed. If that happens, please make the corresponding changes and open a PR.
 
 ## Frontend Setup
 
-For most datasets, we should have the media and thumbnails on a node accessible within the VPN. Ask your supervisor for a local copy.
+For most datasets, we should have the media and thumbnails on a node accessible within the VPN. Ask your supervisor for a local copy or access it via the VPN.
 You should also have been provided with a copy of the frontend config file. Replace `src/config.json` with that file.
