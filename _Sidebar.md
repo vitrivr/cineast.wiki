@@ -12,6 +12,7 @@
 * Advanced
   * [[Extraction to File and Import]]
   * [[Working with IIIF]]
+  * [[Useful Config Hints]]
 * API Documentation
   * [[Websocket API]]
     * [[WS API Temporal Query]]
