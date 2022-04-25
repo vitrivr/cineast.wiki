@@ -1,6 +1,9 @@
 # Feature Extraction
 Without extracting features from data, you will not receive any results for queries.
-To extract features from data, you need a cineast config file and an extraction job config file that describes the location of your data and which features to extract. The basic structure of an extraction job config file is described on the [Extraction Configuration](https://github.com/vitrivr/cineast/wiki/Extraction-Configuration) page.
+
+To extract features from data, you need a cineast config file and an extraction job config file that describes the location of your data and which features to extract. To get started, you can use `cineast.json` and `extraction_config.json`.
+
+The basic structure of an extraction job config file is described on the [Extraction Configuration](https://github.com/vitrivr/cineast/wiki/Extraction-Configuration) page.
 
 The following instructions assume that you are executing the commands from inside the Cineast CLI (available both in the API and standalone Jar)
 
@@ -12,7 +15,7 @@ The following sections are only a guide for simple extraction of small-scale col
 
 In the most simple use case, features are extracted directly into a running Cottontail DB instance. The instructions to set up and run Cottontail DB can be found [on its GitHub page](https://github.com/vitrivr/cottontaildb).
 
-From this point on, we assume you have create a custom extraction file called `extraction_config.json`
+From this point on, we assume you are using an extraction config file called `extraction_config.json` (available by default)
 
 1. Set up the database schema for the extracted features:
 ```
@@ -29,7 +32,7 @@ extract --extraction extraction_config.json
 
 ### How can I check if my data has been extracted successfully?
 - You can execute a query, i.e. in vitrivr-ng.
-- You can check the contents of Cottontail DB using its CLI. For example, enter the command `query count cineast.cineast_segment` in the CLI (v0.12.0) to see how many segments are in the database. Use `help` to get more information about the Cottontail CLI.
+- You can check the contents of Cottontail DB using its CLI. For example, enter the command `query count cineast.cineast_segment` in the CLI (v0.15.0) to see how many segments are in the database. Use `help` to get more information about the Cottontail CLI.
 
 ### I extracted some data twice. What do I do?
 - You can simply clean all extracted data by running `setup --extraction extraction_config.json --clean` and then re-extract data.
