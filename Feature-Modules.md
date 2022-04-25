@@ -105,6 +105,7 @@ MotionHistogram | motion | motion paths | 8-bin normalized motion histogram
 MotionHistogramBackground | TODO | TODO | TODO
 ObjectInstances | TODO | TODO | TODO
 OCRSearch | TODO | TODO | TODO
+ProvidedOCRSearch | TODO | TODO | TODO
 RangeBooleanRetriever | TODO | TODO | TODO
 SaturationGrid8 | local color | most representative frame | 8x8 grid-partitioned saturation value
 SegmentTags | TODO | TODO | TODO
@@ -116,25 +117,8 @@ SphericalHarmonicsLow | TODO | TODO | TODO
 STMP7EH | motion | frame list | STMP7EH motion descriptor
 SubDivAverageFuzzyColor | local color | average image | same as AverageFuzzyHist but on a 3x3 grid-partition
 SubDivMedianFuzzyColor | local color | median image | same as MedianFuzzyHist but on a 3x3 grid-partition
-SubDivMotionHistogram2 | motion | motion paths | Same as MotionHistogram but with a 2x2 grid-partition
-SubDivMotionHistogram3 | motion | motion paths | Same as MotionHistogram but with a 3x3 grid-partition
-SubDivMotionHistogram4 | motion | motion paths | Same as MotionHistogram but with a 4x4 grid-partition
-SubDivMotionHistogram5 | motion | motion paths | Same as MotionHistogram but with a 5x5 grid-partition
-SubDivMotionHistogramBackground2 | TODO | TODO | TODO
-SubDivMotionHistogramBackground3 | TODO | TODO | TODO
-SubDivMotionHistogramBackground4 | TODO | TODO | TODO
-SubDivMotionHistogramBackground5 | TODO | TODO | TODO
-SubDivMotionSum2 | motion | motion paths | Same as MotionSum but with a 2x2 grid-partition
-SubDivMotionSum3 | motion | motion paths | Same as MotionSum but with a 3x3 grid-partition
-SubDivMotionSum4 | motion | motion paths | Same as MotionSum but with a 4x4 grid-partition
-SubDivMotionSum5 | motion | motion paths | Same as MotionSum but with a 5x5 grid-partition
-SubDivMotionSumBackground2 | TODO | TODO | TODO
-SubDivMotionSumBackground3 | TODO | TODO | TODO
-SubDivMotionSumBackground4 | TODO | TODO | TODO
-SubDivMotionSumBackground5 | TODO | TODO | TODO
 SubtitleFulltextSearch | text | subtitles | matches sentence fragments in subtitle elements
 SURFMirflickr25K256 | TODO | TODO | TODO
 SURFMirflickr25K512 | TODO | TODO | TODO
-TagsFtSearch | TODO | TODO | TODO
 TemporalDistance | TODO | TODO | TODO
-WSDMTICollectionBooleanRetriever | TODO | TODO | TODO
+VisualTextCoEmbedding | TODO | TODO | TODO
