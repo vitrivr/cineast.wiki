@@ -3,7 +3,7 @@ This is a guide on how to set-up your local environment to contribute to and use
 ## Prerequisites
 
 It is expected that you have a JDK installed.
-We recommend one provided by [Open JDK](https://openjdk.java.net/install/). Please develop on JDK 11+.
+We recommend one provided by [Open JDK](https://openjdk.java.net/install/). Please develop on JDK 17+.
 
 Furthermore, you also have to setup the storage layer, [CottontailDB](https://github.com/vitrivr/cottontaildb). Consult its documentation for setup and installation.
 
