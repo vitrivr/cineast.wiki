@@ -18,7 +18,7 @@ Starting the API is done via the `org.vitrivr.cineast.api.Main` class, which tak
 
 To run a command directly with the Standalone entry point, use the `org.vitrivr.cineast.standalone.Main` class.
 
-Make sure that the `retriever` modules are consistent with those in your cottontail instance.
+Make sure that the `retriever` modules are consistent with those that you have used or plan to use during extraction or import into cottontail.
 
 ## CLI / Util Commands
 
