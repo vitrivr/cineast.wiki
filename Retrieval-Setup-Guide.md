@@ -9,7 +9,7 @@ After following these steps, you should have a running Cineast instance, that al
 * Previously setup the database layer, [CottontailDB](https://github.com/vitrivr/cottontaildb/)
 * Previously extracted or somehow got data into CottontailDB
 * Having the media files corresponding to the data
-* All software requirements, such as a JDK >8
+* All software requirements, such as a JDK >17
 * Cloned or downloaded [vitrivr-ng](https://github.com/vitrivr/vitrivr-ng)
   * Performed `npm install` and `ng build --prod` in the VitrivrNG folder
 * **Optional**: Ideally vitrivr-ng and cineast are siblings in the file tree, in order that the path for VitrivrNG is `../vitrivr-ng`. This path is used later in this guide.
