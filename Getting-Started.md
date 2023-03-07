@@ -10,7 +10,7 @@ If you plan on using Cineast with vitrivr-ng, use the `API` entry point.
 
 ## Building with Gradle
 
-Generate the API jar with `gradlew cineast-api:shadowJar` or the Standalone jar with `gradlew cineast-runtime:shadowJar`. You can then start Cineast using a config file with `java -jar cineast-api/build/libs/cineast-api-x.x-full.jar cineast.json` or run a command using the standalone version with `java -jar cineast-runtime/build/libs/cineast-runtime-x.x-full.jar cineast.json <command>`. Remember that the standalone version does not offer API endpoints for vitrivr-ng or other frontends.
+Generate the API jar with `gradlew cineast-api:shadowJar` or the Standalone jar with `gradlew cineast-runtime:shadowJar`. You can then start Cineast using a config file with `java -jar cineast-api/build/libs/cineast-api-x.x-all.jar cineast.json` or run a command using the standalone version with `java -jar cineast-runtime/build/libs/cineast-runtime-x.x-all.jar cineast.json <command>`. Remember that the standalone version does not offer API endpoints for vitrivr-ng or other frontends.
 
 ## Building with an IDE
 
