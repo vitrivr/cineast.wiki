@@ -64,5 +64,5 @@ This is pretty much the default value.
   }
   ```
 
-6. Test your setup by navigating in you browser to `<protocol>://<cineast-host>:<cineast-port>` (with default settings: `http://localhost:4567`)  and see
+6. Test your setup by navigating in your browser to `<protocol>://<cineast-host>:<cineast-port>` (with default settings: `http://localhost:4567`)  and see
 whether VitrivrNG is served. Perform a test query and confirm both, the thumbnails are properly rendered and also the video preview is working.
