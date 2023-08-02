@@ -55,7 +55,7 @@ The `database` object contains information on where the extracted data should be
 The above example would attempt to write the extracted data directly into a Cottontail DB instance. To instead write extracted data as JSON files, the `database` object would have to be replaced with:
 ```json
 "database":{
-	"selector": "JSON",
+	"selector": "NONE",
 	"writer": "JSON",
 	"host": "/output/path/for/extracted/data/jsons"
 }
